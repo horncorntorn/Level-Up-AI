@@ -1,0 +1,9 @@
+{
+  "name": "LEVEL UP AI",
+  "short_name": "LEVEL UP",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080c0a",
+  "theme_color": "#090d0b",
+  "description": "Seu painel pessoal de evolução."
+}
